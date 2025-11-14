@@ -1,0 +1,8 @@
+# Default owner (Team Lead)
+* @DanyloOleshchenko
+
+# Optional: assign reviewers for specific modules if needed
+# /CardGame/src/deck.c @devA
+# /CardGame/src/sort.c @devB
+# /CardGame/src/game.c @devC
+# /CardGame/src/io.c   @devD
